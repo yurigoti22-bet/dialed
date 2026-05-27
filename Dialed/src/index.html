@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dialed Clone</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="game">
+
+    <h1>DIALED</h1>
+
+    <div class="color-box" id="colorBox"></div>
+
+    <div class="sliders" id="sliders">
+
+      <div class="slider-box">
+        <label>Hue</label>
+        <input type="range" min="0" max="360" value="180" id="hue">
+      </div>
+
+      <div class="slider-box">
+        <label>Saturation</label>
+        <input type="range" min="0" max="100" value="50" id="sat">
+      </div>
+
+      <div class="slider-box">
+        <label>Brightness</label>
+        <input type="range" min="0" max="100" value="50" id="light">
+      </div>
+
+    </div>
+
+    <button id="startBtn">COMEÇAR</button>
+
+    <div class="score" id="score"></div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
